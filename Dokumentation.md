@@ -12,7 +12,7 @@ Folgende Vorraussetzungen sind für das fbGraph Plugin notwendig:
 - moziloCMS ab Version 2.0
 
 ## Download
-[fancyBox-master.zip](https://github.com/devmount-mozilo/fancyBox/archive/master.zip) [~188 KB]
+[fbGraph-master.zip](https://github.com/devmount-mozilo/fbGraph/archive/master.zip) [~23 KB]
 
 ## Installation
 
